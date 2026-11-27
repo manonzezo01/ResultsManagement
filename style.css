@@ -1,0 +1,286 @@
+
+/* =========================
+   General Settings
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f4f7fc;
+    color: #263247;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    background: linear-gradient(135deg, #172554, #1e40af);
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    color: white !important;
+}
+
+.brand-icon {
+    margin-left: 8px;
+}
+
+.navbar-text {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+/* =========================
+   Page Header
+========================= */
+
+.page-header {
+    padding: 25px 0 15px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #64748b;
+    margin: 0;
+}
+
+/* =========================
+   Statistics Cards
+========================= */
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.stat-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.stat-card h6 {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.stat-card h2 {
+    color: #1e40af;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* =========================
+   Main Cards
+========================= */
+
+.main-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.section-title {
+    margin-bottom: 22px;
+}
+
+.section-title h3 {
+    color: #172554;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =========================
+   Form
+========================= */
+
+.form-label {
+    color: #334155;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.form-control {
+    border: 1px solid #dce3ee;
+    border-radius: 9px;
+    padding: 11px 13px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn {
+    border-radius: 9px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #1e40af;
+    border-color: #1e40af;
+}
+
+.btn-primary:hover {
+    background: #172554;
+    border-color: #172554;
+    transform: translateY(-2px);
+}
+
+.btn-warning {
+    background: #fbbf24;
+    border-color: #fbbf24;
+    color: #422006;
+}
+
+.btn-warning:hover {
+    background: #f59e0b;
+    border-color: #f59e0b;
+}
+
+/* =========================
+   Students Table
+========================= */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: #eff4ff;
+    color: #1e3a8a;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 15px 10px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 14px 10px;
+    color: #475569;
+    font-size: 13px;
+}
+
+.table tbody tr:hover {
+    background-color: #f8faff;
+}
+
+.empty-message {
+    color: #94a3b8 !important;
+    padding: 25px !important;
+    text-align: center;
+}
+
+/* =========================
+   Alerts
+========================= */
+
+.alert {
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* =========================
+   Mercy Report
+========================= */
+
+#mercyReport {
+    line-height: 1.9;
+}
+
+#mercyReport h4 {
+    color: #172554;
+    font-weight: 800;
+}
+
+#mercyReport .report-box {
+    background: #f0f7ff;
+    border: 1px solid #dbeafe;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    color: #64748b;
+    font-size: 13px;
+}
+
+footer p {
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .page-header h1 {
+        font-size: 23px;
+    }
+
+    .main-card {
+        padding: 18px;
+    }
+
+    .section-title h3 {
+        font-size: 18px;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .navbar-text {
+        font-size: 12px;
+    }
+
+}
